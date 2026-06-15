@@ -1,4 +1,4 @@
-# Landing Page Evaluation Prompt Series
+# CRIT — Conversion Readiness Inspection Toolkit
 
 **Purpose:** A series of prompts to help founders get rigorous, opinionated, adversarial feedback on their landing pages using Claude. The goal is to find — and fix — the specific reasons your page isn't converting.
 

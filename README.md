@@ -1,8 +1,10 @@
-# The Landing Page Teardown
+# CRIT — the Conversion Readiness Inspection Toolkit
 
-**A free, 10-prompt series that runs your landing page through the same brutal gauntlet a $500/hr conversion consultant would — using Claude, in about an hour.**
+**A free, 10-prompt series that reviews your landing page the way a good conversion copywriter would — using Claude, in about an hour.**
 
-Paste in your page. Get ruthless, specific, quote-the-exact-line feedback on why it isn't converting — and exactly what to change this week.
+*CRIT runs the page through the same checks you'd pay a consultant for: a 5-second click test, a value-equation audit, the five objections, and a post-click funnel review.*
+
+Paste in your page. Get specific, quote-the-exact-line feedback on what's working, what isn't, and what to change this week.
 
 No signup. No course. No "book a call." Copy the prompts, run them, ship the fixes.
 
@@ -10,9 +12,9 @@ No signup. No course. No "book a call." Copy the prompts, run them, ship the fix
 
 ## Why this exists
 
-I spend a lot of time helping founders. The single most common reason a good product doesn't grow isn't the product — it's a landing page that fails the first five seconds. The founder is too close to it to see why.
+I spend a lot of time helping founders, and a common reason a good product doesn't grow is a landing page that loses people in the first few seconds. The founder is usually too close to it to see why.
 
-So I built a series of prompts that make an AI do what a great (and merciless) direct-response copywriter does: read your page like a skeptical, time-poor, already-been-burned customer, and tell you the truth.
+So I built a series of prompts that get an AI to do what a good direct-response copywriter does: read your page like a skeptical, time-poor customer, and tell you what's actually landing and what isn't.
 
 It's worked well enough with the founders I work with that I'm releasing it for everyone. If it helps you, **star the repo and tag a founder who needs it** — that's the only "payment."
 
@@ -30,7 +32,7 @@ Run the full series and you'll walk away with:
 - A **funnel friction audit** — because the page earns the click, but the funnel earns the activation
 - The **"if you only do one thing"** change for the next 7 days
 
-It's adversarial on purpose. The feedback that stings most is usually the truest.
+It's adversarial on purpose — the goal is honest feedback, not encouragement.
 
 ---
 
